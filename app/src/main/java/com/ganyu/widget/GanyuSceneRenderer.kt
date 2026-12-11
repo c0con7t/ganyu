@@ -230,7 +230,6 @@ object GanyuSceneRenderer {
 
     private fun blendColor(c1: Int, c2: Int, ratio: Float): Int {
         val r = ratio.coerceIn(0f, 1f)
-Используйте код с осторожностью.
 val a = (Color.alpha(c1) + (Color.alpha(c2) - Color.alpha(c1)) * r).toInt()
 val red = (Color.red(c1) + (Color.red(c2) - Color.red(c1)) * r).toInt()
 val green = (Color.green(c1) + (Color.green(c2) - Color.green(c1)) * r).toInt()
